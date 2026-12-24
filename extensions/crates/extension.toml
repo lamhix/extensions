@@ -1,10 +1,11 @@
 name = "Rust Crates"
 description = "Search crates.io and open the documentation"
 keyword = "crate"
+category = "developers"
 also = ["crates"]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 3
+version = 4
 main = "main.js"
 examples = ["serde", "terminal ui"]
 sites = ["crates.io"]

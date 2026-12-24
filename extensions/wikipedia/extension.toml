@@ -1,10 +1,11 @@
 name = "Wikipedia"
 description = "The start of an article without opening it"
 keyword = "wp"
+category = "knowledge"
 also = ["wikipedia", "ويكي", "ويكيبيديا", "вики", "википедия"]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 4
+version = 5
 main = "main.js"
 examples = ["alhambra", "القاهرة", "ada lovelace"]
 sites = ["en.wikipedia.org", "ar.wikipedia.org", "ru.wikipedia.org", "el.wikipedia.org"]

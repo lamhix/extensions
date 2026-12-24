@@ -1,6 +1,7 @@
 name = "Prayer Times"
 description = "Prayer times, the Qibla and the Hijri date for your city"
 keyword = "prayer"
+category = "everyday"
 also = [
   "prayers", "salah", "salat", "namaz", "adhan", "athan", "qibla", "qiblah", "hijri",
   "صلاة", "الصلاة", "أوقات الصلاة", "مواعيد الصلاة", "أذان", "الأذان",
@@ -8,7 +9,7 @@ also = [
 ]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 2
+version = 3
 main = "main.js"
 examples = ["", "qibla", "makkah", "hijri 2027-02-08"]
 sites = ["geocoding-api.open-meteo.com"]

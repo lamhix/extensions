@@ -1,9 +1,10 @@
 name = "Notes"
 description = "Write something down and find it again"
 keyword = "note"
+category = "everyday"
 also = ["notes", "todo", "ملاحظة", "ملاحظات", "مهام", "заметка", "заметки"]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 3
+version = 4
 main = "main.js"
 examples = ["", "pick up the parcel", "coffee"]

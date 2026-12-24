@@ -1,9 +1,10 @@
 name = "npm Packages"
 description = "Search npm and copy the install command"
 keyword = "npm"
+category = "developers"
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 2
+version = 3
 main = "main.js"
 examples = ["date picker", "typescript"]
 sites = ["registry.npmjs.org"]

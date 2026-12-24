@@ -1,10 +1,11 @@
 name = "Command Examples"
 description = "How to use a terminal command, by the tldr-pages contributors"
 keyword = "tldr"
+category = "developers"
 also = ["cheat"]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 2
+version = 3
 main = "main.js"
 examples = ["tar", "git commit", "ffmpeg"]
 sites = ["raw.githubusercontent.com"]

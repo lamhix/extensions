@@ -1,10 +1,11 @@
 name = "Dictionary"
 description = "What a word means, from Wiktionary"
 keyword = "def"
+category = "knowledge"
 also = ["define", "dictionary", "معنى", "قاموس", "слово"]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 2
+version = 3
 main = "main.js"
 examples = ["serendipity", "كتاب", "petrichor"]
 sites = ["en.wiktionary.org"]

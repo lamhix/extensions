@@ -1,9 +1,10 @@
 name = "MDN Web Docs"
 description = "HTML, CSS and JavaScript, explained by Mozilla Contributors"
 keyword = "mdn"
+category = "developers"
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 2
+version = 3
 main = "main.js"
 examples = ["array map", "flexbox"]
 sites = ["developer.mozilla.org"]

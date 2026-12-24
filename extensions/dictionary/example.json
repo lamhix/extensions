@@ -17,7 +17,8 @@
       {
         "title": "Open “serendipity” in Wiktionary",
         "subtitle": "How it is said, where it comes from, and more meanings",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       }
     ]
   },
@@ -64,7 +65,8 @@
       {
         "title": "Open “petrichor” in Wiktionary",
         "subtitle": "How it is said, where it comes from, and more meanings",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       }
     ]
   }

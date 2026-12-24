@@ -4,7 +4,8 @@
     "rows": [
       {
         "title": "react-day-picker  10.0.3",
-        "subtitle": "56.0M a week · Customizable Date Picker for React"
+        "subtitle": "56.0M a week · Customizable Date Picker for React",
+        "enter": "open"
       },
       {
         "title": "npm install react-day-picker",
@@ -14,19 +15,23 @@
       {
         "title": "Open its repository",
         "subtitle": "https://github.com/gpbl/react-day-picker",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       },
       {
         "title": "react-date-picker  12.1.0",
-        "subtitle": "534K a week · A date picker for your React app."
+        "subtitle": "534K a week · A date picker for your React app.",
+        "enter": "open"
       },
       {
         "title": "@zag-js/date-picker  1.49.5",
-        "subtitle": "2.0M a week · Core logic for the date-picker widget implemented as a state machine"
+        "subtitle": "2.0M a week · Core logic for the date-picker widget implemented as a state machine",
+        "enter": "open"
       },
       {
         "title": "@duetds/date-picker  1.4.0",
-        "subtitle": "34K a week · Duet Date Picker is an open source version of Duet Design System’s accessible date picker."
+        "subtitle": "34K a week · Duet Date Picker is an open source version of Duet Design System’s accessible date picker.",
+        "enter": "open"
       }
     ]
   },
@@ -35,7 +40,8 @@
     "rows": [
       {
         "title": "typescript  7.1.2",
-        "subtitle": "492.3M a week · TypeScript is a language for application scale JavaScript development"
+        "subtitle": "492.3M a week · TypeScript is a language for application scale JavaScript development",
+        "enter": "open"
       },
       {
         "title": "npm install typescript",
@@ -45,19 +51,23 @@
       {
         "title": "Open its repository",
         "subtitle": "https://github.com/microsoft/TypeScript",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       },
       {
         "title": "@typescript-eslint/eslint-plugin  8.77.0",
-        "subtitle": "189.4M a week · TypeScript plugin for ESLint"
+        "subtitle": "189.4M a week · TypeScript plugin for ESLint",
+        "enter": "open"
       },
       {
         "title": "@babel/preset-typescript  8.1.8",
-        "subtitle": "84.6M a week · Babel preset for TypeScript."
+        "subtitle": "84.6M a week · Babel preset for TypeScript.",
+        "enter": "open"
       },
       {
         "title": "@typescript-eslint/scope-manager  8.77.0",
-        "subtitle": "234.8M a week · TypeScript scope analyser for ESLint"
+        "subtitle": "234.8M a week · TypeScript scope analyser for ESLint",
+        "enter": "open"
       }
     ]
   }

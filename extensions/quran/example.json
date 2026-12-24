@@ -27,7 +27,8 @@
       {
         "title": "Open سورة البقرة 255",
         "subtitle": "2 · Al-Baqara, The Cow · 286 verses",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       }
     ]
   },
@@ -46,7 +47,8 @@
       {
         "title": "Open سورة الكهف 10",
         "subtitle": "18 · Al-Kahf, The Cave · 110 verses",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       }
     ]
   },

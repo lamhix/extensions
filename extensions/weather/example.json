@@ -4,7 +4,7 @@
     "rows": [
       {
         "title": "16°C  Amman",
-        "subtitle": "Cloudy · feels like 13° · wind 5 km/h · Amman Governorate, Jordan",
+        "subtitle": "Cloudy · feels like 13° · wind 6 km/h · Amman Governorate, Jordan",
         "icon": "☁️"
       },
       {
@@ -30,7 +30,8 @@
       {
         "title": "Make Amman my city",
         "subtitle": "Shown when you type only weather",
-        "icon": "📍"
+        "icon": "📍",
+        "enter": "run"
       }
     ]
   },
@@ -39,7 +40,7 @@
     "rows": [
       {
         "title": "16°C  عمّان",
-        "subtitle": "Cloudy · feels like 13° · wind 5 km/h · محافظة عمّان, الأردن",
+        "subtitle": "Cloudy · feels like 13° · wind 6 km/h · محافظة عمّان, الأردن",
         "icon": "☁️"
       },
       {
@@ -65,7 +66,8 @@
       {
         "title": "Make عمّان my city",
         "subtitle": "Shown when you type only weather",
-        "icon": "📍"
+        "icon": "📍",
+        "enter": "run"
       }
     ]
   },
@@ -74,8 +76,8 @@
     "rows": [
       {
         "title": "6°C  Tokyo",
-        "subtitle": "Cloudy · feels like 4° · wind 4 km/h · Japan",
-        "icon": "☁️"
+        "subtitle": "Drizzle · feels like 4° · wind 5 km/h · Japan",
+        "icon": "🌦️"
       },
       {
         "title": "Today  7° / 5°",
@@ -100,7 +102,8 @@
       {
         "title": "Make Tokyo my city",
         "subtitle": "Shown when you type only weather",
-        "icon": "📍"
+        "icon": "📍",
+        "enter": "run"
       }
     ]
   }

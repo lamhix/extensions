@@ -4,7 +4,8 @@
     "rows": [
       {
         "title": "serde  1.0.230",
-        "subtitle": "2.0B downloads · A generic serialization/deserialization framework"
+        "subtitle": "2.0B downloads · A generic serialization/deserialization framework",
+        "enter": "open"
       },
       {
         "title": "serde = \"1.0.230\"",
@@ -14,19 +15,23 @@
       {
         "title": "Open its repository",
         "subtitle": "https://github.com/serde-rs/serde",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       },
       {
         "title": "serde-saphyr  3.1.0",
-        "subtitle": "35.7M downloads · YAML (de)serializer for Serde, emphasizing panic-free parsing, fast builds and good error re…"
+        "subtitle": "35.8M downloads · YAML (de)serializer for Serde, emphasizing panic-free parsing, fast builds and good error re…",
+        "enter": "open"
       },
       {
         "title": "clickhouse  0.15.3",
-        "subtitle": "19.9M downloads · Official Rust client for ClickHouse DB"
+        "subtitle": "19.9M downloads · Official Rust client for ClickHouse DB",
+        "enter": "open"
       },
       {
         "title": "serde_yml  0.0.13",
-        "subtitle": "27.1M downloads · DEPRECATED — `serde_yml` is unmaintained. This release is a thin compatibility shim that for…"
+        "subtitle": "27.1M downloads · DEPRECATED — `serde_yml` is unmaintained. This release is a thin compatibility shim that for…",
+        "enter": "open"
       }
     ]
   },
@@ -35,7 +40,8 @@
     "rows": [
       {
         "title": "gitui  0.28.1",
-        "subtitle": "185K downloads · blazing fast terminal-ui for git"
+        "subtitle": "185K downloads · blazing fast terminal-ui for git",
+        "enter": "open"
       },
       {
         "title": "gitui = \"0.28.1\"",
@@ -45,19 +51,23 @@
       {
         "title": "Open its repository",
         "subtitle": "https://github.com/gitui-org/gitui",
-        "icon": "🔗"
+        "icon": "🔗",
+        "enter": "open"
       },
       {
         "title": "ftui-core  0.11.1",
-        "subtitle": "82K downloads · Terminal lifecycle, capabilities, and event parsing for FrankenTUI."
+        "subtitle": "82K downloads · Terminal lifecycle, capabilities, and event parsing for FrankenTUI.",
+        "enter": "open"
       },
       {
         "title": "ftui-tty  0.11.1",
-        "subtitle": "21K downloads · Native Unix terminal backend for FrankenTUI (replaces Crossterm)."
+        "subtitle": "21K downloads · Native Unix terminal backend for FrankenTUI (replaces Crossterm).",
+        "enter": "open"
       },
       {
         "title": "ftui-backend  0.11.1",
-        "subtitle": "77K downloads · Backend traits for FrankenTUI: platform abstraction for input, presentation, and time."
+        "subtitle": "77K downloads · Backend traits for FrankenTUI: platform abstraction for input, presentation, and time.",
+        "enter": "open"
       }
     ]
   }

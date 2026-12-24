@@ -4,7 +4,8 @@
     "rows": [
       {
         "title": "alacritty/alacritty",
-        "subtitle": "★ 67K · Rust · A cross-platform, OpenGL terminal emulator."
+        "subtitle": "★ 67K · Rust · A cross-platform, OpenGL terminal emulator.",
+        "enter": "open"
       },
       {
         "title": "git clone https://github.com/alacritty/alacritty.git",
@@ -13,19 +14,23 @@
       },
       {
         "title": "jackpal/Android-Terminal-Emulator",
-        "subtitle": "★ 3.2K · Java · Archived · A VT-100 terminal emulator for the Android OS"
+        "subtitle": "★ 3.2K · Java · Archived · A VT-100 terminal emulator for the Android OS",
+        "enter": "open"
       },
       {
         "title": "termux/termux-app",
-        "subtitle": "★ 68K · Java · Termux - a terminal emulator application for Android OS extendible by variety of packages."
+        "subtitle": "★ 68K · Java · Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+        "enter": "open"
       },
       {
         "title": "felixse/FluentTerminal",
-        "subtitle": "★ 9.6K · C# · A Terminal Emulator based on UWP and web technologies."
+        "subtitle": "★ 9.6K · C# · A Terminal Emulator based on UWP and web technologies.",
+        "enter": "open"
       },
       {
         "title": "railsware/upterm",
-        "subtitle": "★ 19K · TypeScript · Archived · A terminal emulator for the 21st century."
+        "subtitle": "★ 19K · TypeScript · Archived · A terminal emulator for the 21st century.",
+        "enter": "open"
       }
     ]
   },
@@ -34,7 +39,8 @@
     "rows": [
       {
         "title": "atom/atom",
-        "subtitle": "★ 61K · JavaScript · Archived · :atom: The hackable text editor"
+        "subtitle": "★ 61K · JavaScript · Archived · :atom: The hackable text editor",
+        "enter": "open"
       },
       {
         "title": "git clone https://github.com/atom/atom.git",
@@ -43,19 +49,23 @@
       },
       {
         "title": "textAngular/textAngular",
-        "subtitle": "★ 3.9K · JavaScript · A radically powerful Text-Editor/Wysiwyg editor for Angular.js! Create multiple editor i…"
+        "subtitle": "★ 3.9K · JavaScript · A radically powerful Text-Editor/Wysiwyg editor for Angular.js! Create multiple editor i…",
+        "enter": "open"
       },
       {
         "title": "mdx-editor/editor",
-        "subtitle": "★ 3.7K · TypeScript · A rich text editor React component for markdown"
+        "subtitle": "★ 3.7K · TypeScript · A rich text editor React component for markdown",
+        "enter": "open"
       },
       {
         "title": "helix-editor/helix",
-        "subtitle": "★ 47K · Rust · A post-modern modal text editor."
+        "subtitle": "★ 47K · Rust · A post-modern modal text editor.",
+        "enter": "open"
       },
       {
         "title": "limetext/lime",
-        "subtitle": "★ 15K · Open source API-compatible alternative to the text editor Sublime Text"
+        "subtitle": "★ 15K · Open source API-compatible alternative to the text editor Sublime Text",
+        "enter": "open"
       }
     ]
   }

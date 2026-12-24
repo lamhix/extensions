@@ -4,27 +4,33 @@
     "rows": [
       {
         "title": "Array.prototype.map()",
-        "subtitle": "The map() method of Array instances creates a new array populated with the results of calling a provided funct…"
+        "subtitle": "The map() method of Array instances creates a new array populated with the results of calling a provided funct…",
+        "enter": "open"
       },
       {
         "title": "TypedArray.prototype.map()",
-        "subtitle": "The map() method of TypedArray instances creates a new typed array populated with the results of calling a pro…"
+        "subtitle": "The map() method of TypedArray instances creates a new typed array populated with the results of calling a pro…",
+        "enter": "open"
       },
       {
         "title": "Array.prototype.flatMap()",
-        "subtitle": "The flatMap() method of Array instances returns a new array formed by applying a given callback function to ea…"
+        "subtitle": "The flatMap() method of Array instances returns a new array formed by applying a given callback function to ea…",
+        "enter": "open"
       },
       {
         "title": "Array.from()",
-        "subtitle": "The Array.from() static method creates a new, shallow-copied Array instance from an iterable or array-like obj…"
+        "subtitle": "The Array.from() static method creates a new, shallow-copied Array instance from an iterable or array-like obj…",
+        "enter": "open"
       },
       {
         "title": "Array.fromAsync()",
-        "subtitle": "The Array.fromAsync() static method creates a new, shallow-copied Array instance from an async iterable, itera…"
+        "subtitle": "The Array.fromAsync() static method creates a new, shallow-copied Array instance from an async iterable, itera…",
+        "enter": "open"
       },
       {
         "title": "TypedArray.from()",
-        "subtitle": "The TypedArray.from() static method creates a new typed array from an array-like or iterable object. This meth…"
+        "subtitle": "The TypedArray.from() static method creates a new typed array from an array-like or iterable object. This meth…",
+        "enter": "open"
       }
     ]
   },
@@ -33,27 +39,33 @@
     "rows": [
       {
         "title": "Flexbox",
-        "subtitle": "Flexbox is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill…"
+        "subtitle": "Flexbox is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill…",
+        "enter": "open"
       },
       {
         "title": "Flexbox",
-        "subtitle": "Flexbox is the commonly-used name for the CSS flexible box layout module, a layout model for displaying items…"
+        "subtitle": "Flexbox is the commonly-used name for the CSS flexible box layout module, a layout model for displaying items…",
+        "enter": "open"
       },
       {
         "title": "Basic concepts of flexbox",
-        "subtitle": "The flexible box layout module (usually referred to as flexbox) is a one-dimensional layout model for distribu…"
+        "subtitle": "The flexible box layout module (usually referred to as flexbox) is a one-dimensional layout model for distribu…",
+        "enter": "open"
       },
       {
         "title": "Box alignment in flexbox",
-        "subtitle": "The box alignment module details how alignment works in various layout methods. In this guide, we explore how…"
+        "subtitle": "The box alignment module details how alignment works in various layout methods. In this guide, we explore how…",
+        "enter": "open"
       },
       {
         "title": "Test your skills: Flexbox",
-        "subtitle": "The aim of this skill test is to help you assess whether you understand how flexbox and flex items behave. Bel…"
+        "subtitle": "The aim of this skill test is to help you assess whether you understand how flexbox and flex items behave. Bel…",
+        "enter": "open"
       },
       {
         "title": "Typical use cases of flexbox",
-        "subtitle": "In this guide, we will take a look at some of the common use cases for flexbox — those places where flexbox ma…"
+        "subtitle": "In this guide, we will take a look at some of the common use cases for flexbox — those places where flexbox ma…",
+        "enter": "open"
       }
     ]
   }

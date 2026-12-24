@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "lamhix-store start",
+    "build": "lamhix-store build",
+    "site": "lamhix-store site",
+    "release": "lamhix-store release"
+  },
+  "devDependencies": {
+    "lamhix-store": "git+https://github.com/lamhix/store.git"
+  },
+  "official": ["crates", "dictionary", "github", "mdn", "notes", "npm", "prayer", "quran", "tldr", "weather", "wikipedia"]
+}

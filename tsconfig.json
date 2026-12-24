@@ -1,0 +1,4 @@
+{
+  "extends": "lamhix-store/tsconfig.json",
+  "include": ["extensions/*/main.ts"]
+}

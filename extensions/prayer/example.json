@@ -59,6 +59,21 @@
     ]
   },
   {
+    "query": "makkah",
+    "rows": [
+      {
+        "title": "Makkah  مكة",
+        "subtitle": "Make it my city. For any other, type its name",
+        "icon": "📍"
+      },
+      {
+        "title": "Makkāh Colony",
+        "subtitle": "Punjab, Pakistan · Make it my city",
+        "icon": "📍"
+      }
+    ]
+  },
+  {
     "query": "hijri 2027-02-08",
     "rows": [
       {

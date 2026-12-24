@@ -1,7 +1,8 @@
-// Prayer times, the Qibla and the Hijri date, worked out here without asking any site. It
-// remembers one city, chosen the first time.
+// Prayer times, the Qibla and the Hijri date, worked out here. It remembers one city, chosen
+// the first time, and asks a site only to find a city by its name.
+import { findPlaces } from "../../lib/places";
 import { type Method, METHODS, type Place, prayerTimes, qibla, toHijri } from "./sun";
-import { type City, CITIES, nearest } from "./cities";
+import { type City, CITIES, usualMethod } from "./cities";
 
 const NAMES = [
   ["Fajr", "الفجر"],
@@ -20,7 +21,7 @@ const MONTHS = [
 const QIBLA = ["qibla", "qiblah", "قبلة", "القبلة", "اتجاه القبلة"];
 const HIJRI = ["hijri", "هجري", "الهجري", "التاريخ الهجري"];
 
-export const search: Lamhix.Search = (query) => {
+export const search: Lamhix.Search = async (query) => {
   const typed = plain(query);
   if (!typed) return home() ? everything() : [...cities().map(choose), hijriRow(today())];
 
@@ -42,10 +43,20 @@ export const search: Lamhix.Search = (query) => {
   const rows = home() ? timeRows().filter((_, i) => fits(NAMES[i] ?? [])) : [];
   if (fits(QIBLA)) rows.push(home() ? qiblaRow() : note("Choose your city first", "Type its name"));
   if (fits(HIJRI)) rows.push(hijriRow(today()));
-  rows.push(...cities().filter((city) => fits([city.name, city.arabic])).map(choose));
+  const listed = cities().filter((city) => fits([city.name, city.arabic]));
+  rows.push(...listed.map(choose));
+  // The words above are no cities, and one letter finds nothing.
+  if (rows.length > listed.length || typed.length < 2) return rows;
+  try {
+    const found = await findPlaces(query.trim());
+    const near = (a: Place, b: Place) => Math.hypot(a.latitude - b.latitude, a.longitude - b.longitude) < 0.3;
+    rows.push(...found.filter((place) => !listed.some((city) => near(city, place))).map(choose));
+  } catch (err) {
+    if (!rows.length) throw err;
+  }
   return rows.length
     ? rows
-    : [note(`“${query.trim()}” is not in the list`, "Type a large city near you, or your place as 31.95, 35.91")];
+    : [note(`No city called “${query.trim()}”`, "Your place also works as numbers, such as 31.95, 35.91")];
 };
 
 export const action: Lamhix.Act = (id, query) => {
@@ -74,18 +85,18 @@ const hanafi = () => Boolean(lamhix.storage.get("hanafi"));
 
 /** The method chosen, or the one used where the city is. */
 function method(place: Place): Method {
-  const chosen = lamhix.storage.get("method") || nearest(place).method;
+  const chosen = lamhix.storage.get("method") || usualMethod(place);
   return METHODS.find(({ id }) => id === chosen) ?? METHODS[0];
 }
 
 function everything(): Lamhix.Item[] {
   const place = home();
-  if (!place) return search("") as Lamhix.Item[];
+  if (!place) return cities().map(choose);
   return [
     ...timeRows(),
     hijriRow(today()),
     qiblaRow(),
-    { title: `City: ${place.name}`, subtitle: "Choose another", icon: "📍", action: run("cities") },
+    { title: `City: ${place.name}`, subtitle: "Choose another. Times are on this computer's clock", icon: "📍", action: run("cities") },
     {
       title: `Method: ${method(place).name}`,
       subtitle: "How Fajr and Isha are worked out",
@@ -107,14 +118,15 @@ function timeRows(): Lamhix.Item[] {
   if (!place) return [];
   const [year, month, day] = today();
   const times = prayerTimes([year, month, day], place, method(place), hanafi());
-  if (!times) return [note("The sun gives no times there today", "It hardly sets or rises so far north or south")];
-  const moments = times.map((hours) => new Date(Date.UTC(year, month - 1, day) + Math.round(hours * 3600) * 1000));
+  if (!times) return [note("The sun doesn't rise and set there today", "So far north or south, follow the times of a city nearby")];
+  const moments = times.hours.map((hours) => new Date(Date.UTC(year, month - 1, day) + Math.round(hours * 3600) * 1000));
   const now = Date.now();
   const next = moments.findIndex((moment) => moment.getTime() > now);
   return moments.map((moment, i) => {
     const [english, arabic] = NAMES[i]!;
     const time = `${two(moment.getHours())}:${two(moment.getMinutes())}`;
-    const about = `${arabic} · ${place.name}, ${method(place).name}`;
+    const estimated = times.estimated.includes(i) ? " · estimated, as the night is too light" : "";
+    const about = `${arabic} · ${place.name}, ${method(place).name}${estimated}`;
     const left = Math.floor((moment.getTime() - now) / 60_000);
     return {
       title: `${english}  ${time}`,
@@ -171,13 +183,13 @@ function cities(): City[] {
   return [...CITIES].sort((a, b) => Math.abs(a.offset - here) - Math.abs(b.offset - here));
 }
 
-function choose(place: Place & { arabic?: string }): Lamhix.Item {
-  const { name, latitude, longitude } = place;
+function choose(place: Place & { arabic?: string; region?: string }): Lamhix.Item {
+  const { name, latitude, longitude, country } = place;
   return {
     title: place.arabic ? `${name}  ${place.arabic}` : name,
-    subtitle: "Make it my city. For another one, type its name",
+    subtitle: place.region ? `${place.region} · Make it my city` : "Make it my city. For any other, type its name",
     icon: "📍",
-    action: run(`home:${JSON.stringify({ name, latitude, longitude })}`),
+    action: run(`home:${JSON.stringify({ name, latitude, longitude, country })}`),
   };
 }
 

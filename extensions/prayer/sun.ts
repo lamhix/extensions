@@ -5,6 +5,8 @@ export interface Place {
   name: string;
   latitude: number;
   longitude: number;
+  /** Such as "JO", when it is known. */
+  country?: string;
 }
 
 export interface Method {
@@ -56,11 +58,15 @@ function julianDay([year, month, day]: Day): number {
   return Math.floor(365.25 * (year + 4716)) + Math.floor(30.6001 * (month + 1)) + day + leap - 1524.5;
 }
 
-/**
- * Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha in hours from midnight UTC of that day, or
- * nothing where the sun doesn't go that low.
- */
-export function prayerTimes(date: Day, place: Place, method: Method, hanafi: boolean): number[] | undefined {
+export interface Times {
+  /** Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha in hours from midnight UTC of that day. */
+  hours: number[];
+  /** Those of them that come from the length of the night: the sun hardly goes low enough. */
+  estimated: number[];
+}
+
+/** Nothing where the sun doesn't rise and set that day. */
+export function prayerTimes(date: Day, place: Place, method: Method, hanafi: boolean): Times | undefined {
   const { latitude, longitude } = place;
   const start = julianDay(date) - longitude / 360;
   const noon = (at: number) => wrap(12 - sun(start + at)[1], 24);
@@ -72,17 +78,33 @@ export function prayerTimes(date: Day, place: Place, method: Method, hanafi: boo
   };
   const [declination] = sun(start + 13 / 24);
   const shadow = (hanafi ? 2 : 1) + tan(Math.abs(latitude - declination));
+  const sunrise = when(0.833, 6 / 24, -1);
   const maghrib = when(0.833, 18 / 24, 1);
+  // The cosine of no angle gives NaN.
+  if (Number.isNaN(sunrise) || Number.isNaN(maghrib)) return undefined;
   const times = [
     when(method.fajr, 5 / 24, -1),
-    when(0.833, 6 / 24, -1),
+    sunrise,
     noon(12 / 24),
     when(-Math.atan(1 / shadow) / RADIANS, 13 / 24, 1),
     maghrib,
     method.minutes ? maghrib + method.minutes / 60 : when(method.isha, 18 / 24, 1),
-  ].map((hours) => hours - longitude / 15);
-  // The cosine of no angle gives NaN.
-  return times.some(Number.isNaN) ? undefined : times;
+  ];
+  // In the summers of the north the sun stays near the horizon all night, or almost. Then
+  // Fajr and Isha are no further from the day than a part of the night, a sixtieth of it for
+  // each degree, as is done there.
+  const night = 24 - (maghrib - sunrise);
+  const estimated: number[] = [];
+  const [fajr = NaN, , , , , isha = NaN] = times;
+  if (!(sunrise - fajr <= (method.fajr / 60) * night)) {
+    times[0] = sunrise - (method.fajr / 60) * night;
+    estimated.push(0);
+  }
+  if (!method.minutes && !(isha - maghrib <= (method.isha / 60) * night)) {
+    times[5] = maghrib + (method.isha / 60) * night;
+    estimated.push(5);
+  }
+  return { hours: times.map((hours) => hours - longitude / 15), estimated };
 }
 
 /** The direction of the Kaaba, in degrees from true north. */

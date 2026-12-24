@@ -8,6 +8,8 @@ also = [
 ]
 author = "Lamhix"
 contributors = ["JameelSawafta"]
-version = 1
+version = 2
 main = "main.js"
-examples = ["", "qibla", "hijri 2027-02-08"]
+examples = ["", "qibla", "makkah", "hijri 2027-02-08"]
+sites = ["geocoding-api.open-meteo.com"]
+delay_ms = 300

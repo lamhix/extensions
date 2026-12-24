@@ -38,7 +38,8 @@ everything else it can do: ask a site, remember things, open and paste. To make 
    and puts it in your own Lamhix to try. It does that again whenever you save, and says what
    is still missing.
 3. Change its files until it does what you want.
-4. Open a pull request with your folder, and nothing else.
+4. Commit your folder, and nothing else, and push it to your fork. On GitHub, open your fork
+   and press Contribute, then Open pull request.
 
 `lib/places.ts` finds a city by its name, for an extension that needs one: import it, and it
 becomes part of your `main.js`.

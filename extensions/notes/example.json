@@ -38,23 +38,19 @@
     "rows": [
       {
         "title": "Call the garage about the brakes",
-        "subtitle": "Today",
-        "icon": "📝"
+        "subtitle": "Today"
       },
       {
         "title": "Buy coffee and filters",
-        "subtitle": "Today",
-        "icon": "📝"
+        "subtitle": "Today"
       },
       {
         "title": "كتاب عن تاريخ البتراء",
-        "subtitle": "Yesterday",
-        "icon": "📝"
+        "subtitle": "Yesterday"
       },
       {
         "title": "Ask Sara for the hiking route",
-        "subtitle": "3 days ago",
-        "icon": "📝"
+        "subtitle": "3 days ago"
       },
       {
         "title": "Renew the library card",
@@ -115,8 +111,7 @@
       },
       {
         "title": "Buy coffee and filters",
-        "subtitle": "Today",
-        "icon": "📝"
+        "subtitle": "Today"
       }
     ]
   }

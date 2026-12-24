@@ -46,7 +46,7 @@ function list(typed: string): Lamhix.Item[] {
     (note): Lamhix.Item => ({
       title: note.text,
       subtitle: `${note.done ? "Done · " : ""}${when(note.at)}`,
-      icon: note.done ? "✅" : "📝",
+      ...(note.done && { icon: "✅" }),
       action: { type: "run", id: `open:${note.id}` },
     }),
   );

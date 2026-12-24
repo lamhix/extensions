@@ -10,17 +10,34 @@ or start programs, and they reach only the sites they name.
 
 ## Add yours
 
-[Writing an extension](https://github.com/lamhix/lamhix/blob/main/docs/extensions.md)
-explains how they work. Then:
+An extension is a folder:
+
+```
+extensions/my-extension/
+  extension.toml   its name, the word that opens it, who made it, the sites it asks
+  main.ts          what it does (or main.js)
+  icon.svg         its icon, a square picture of only shapes; without one it has an emoji
+  example.json     written for you
+```
+
+`main.ts` has one function. It gets what was typed after the word, and returns the rows to
+show:
+
+```ts
+export const search: Lamhix.Search = (typed) => [
+  { title: typed.toUpperCase(), subtitle: "Enter copies it" },
+];
+```
+
+[Writing an extension](https://github.com/lamhix/lamhix/blob/main/docs/extensions.md) has
+everything else it can do: ask a site, remember things, open and paste. To make one:
 
 1. Fork this repository and clone your fork. With [Node.js](https://nodejs.org) 22 or newer,
    run `npm install` in it once.
 2. `npm start my-extension` makes `extensions/my-extension`, a small extension that works,
    and puts it in your own Lamhix to try. It does that again whenever you save, and says what
    is still missing.
-3. Make it yours: what it does in `main.ts` (or a `main.js`), what it is in
-   `extension.toml`, and its icon in `icon.svg`, a square picture of only shapes. Without
-   one it has an emoji.
+3. Change its files until it does what you want.
 4. Open a pull request with your folder, and nothing else.
 
 `lib/places.ts` finds a city by its name, for an extension that needs one: import it, and it

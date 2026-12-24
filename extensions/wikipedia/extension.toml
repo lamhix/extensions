@@ -6,5 +6,6 @@ icon = "📚"
 author = "Lamhix"
 version = 2
 main = "main.js"
+examples = ["alhambra", "القاهرة", "ada lovelace"]
 sites = ["en.wikipedia.org", "ar.wikipedia.org", "ru.wikipedia.org", "el.wikipedia.org"]
 delay_ms = 300

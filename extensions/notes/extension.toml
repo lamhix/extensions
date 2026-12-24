@@ -6,3 +6,4 @@ icon = "📝"
 author = "Lamhix"
 version = 1
 main = "main.js"
+examples = ["", "pick up the parcel", "coffee"]

@@ -6,5 +6,6 @@ icon = "🌤️"
 author = "Lamhix"
 version = 1
 main = "main.js"
+examples = ["amman", "عمان", "tokyo"]
 sites = ["api.open-meteo.com", "geocoding-api.open-meteo.com"]
 delay_ms = 300

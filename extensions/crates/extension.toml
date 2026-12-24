@@ -6,5 +6,6 @@ icon = "📦"
 author = "Lamhix"
 version = 1
 main = "main.js"
+examples = ["serde", "terminal ui"]
 sites = ["crates.io"]
 delay_ms = 500

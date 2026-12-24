@@ -24,12 +24,23 @@ export const search: Lamhix.Search = async (query) => {
     .sort((a, b) => a.index - b.index)
     .map((page) => ({
       title: page.title,
-      subtitle: page.extract?.replace(/\s+/g, " ").trim() || page.description,
+      subtitle: (page.extract && readable(page.extract)) || page.description,
       action: { type: "open", target: page.fullurl },
     }));
 };
 
 export const action: Lamhix.Act = (_id, query) => search(query);
+
+/** Without how it is pronounced, which the text has right after the name. */
+function readable(extract: string): string {
+  return extract
+    .replace(/\s*\([^()]*[[\u0250-\u02FF][^()]*\)/g, "")
+    // What is left where a sound to play was.
+    .replace(/\((?:\s*[,;:])+\s*/g, "(")
+    .replace(/\s*\(\s*\)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 
 function language(text: string): string {
   if (/\p{Script=Arabic}/u.test(text)) return "ar";

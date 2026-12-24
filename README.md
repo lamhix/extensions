@@ -66,8 +66,8 @@ them first.
 
 ## How it gets to people
 
-Once it is taken in, it goes out with the next list of the store, which is signed: Lamhix
-takes no other. There is nothing more for you to do.
+Once it is taken in, GitHub signs a new list of the store, and everyone's Lamhix has it within
+six hours. There is nothing more for you to do.
 
 ## License
 

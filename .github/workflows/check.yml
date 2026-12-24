@@ -14,6 +14,10 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+          fetch-depth: 2
+      - name: The list of the store is made here, not sent along
+        if: github.event_name == 'pull_request'
+        run: git diff --exit-code --stat HEAD^1 -- store.json store.json.minisig
       - uses: actions/setup-node@v7
         with:
           node-version: 22
@@ -24,3 +28,40 @@ jobs:
           key: answers-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: answers-
       - run: npm ci --ignore-scripts && npm run site
+      - name: What changed has a new version
+        run: node node_modules/lamhix-store/build.js --store
+
+  # What is taken in goes out by itself, in a new list of the store that everyone's Lamhix
+  # takes. The key signs only that; docs/development.md of lamhix/lamhix says how it is made.
+  list:
+    needs: check
+    if: github.event_name == 'push' && github.repository == 'lamhix/extensions'
+    runs-on: ubuntu-latest
+    concurrency: list
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: extensions
+      - uses: actions/checkout@v7
+        with:
+          repository: lamhix/lamhix
+          path: lamhix
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      # Before the key is there.
+      - run: cargo build --quiet --locked -p sign-release
+        working-directory: lamhix
+      - run: npm ci --ignore-scripts
+        working-directory: extensions
+      - name: Sign the list and send it out
+        working-directory: extensions
+        env:
+          LAMHIX_STORE_KEY: ${{ secrets.STORE_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npm run release

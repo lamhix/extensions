@@ -44,6 +44,10 @@ everything else it can do: ask a site, remember things, open and paste. To make 
 `lib/places.ts` finds a city by its name, for an extension that needs one: import it, and it
 becomes part of your `main.js`.
 
+`category` is where it is in the store: `everyday`, `developers`, `knowledge`, `design`, `fun`,
+or `other` if none of them fits. If you miss one, say so in the pull request: once a few of a
+kind are in `other`, they get their own.
+
 `author` is your name or the one you go by; the store shows it beside the extension. Those
 by Lamhix itself are marked Official instead. `contributors` are the GitHub names of
 everyone who wrote it, for their pictures on its page: add yours when you improve one.

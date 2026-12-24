@@ -1,0 +1,10 @@
+name = "Dictionary"
+description = "What a word means, from Wiktionary"
+keyword = "def"
+also = ["define", "dictionary", "معنى", "قاموس", "слово"]
+author = "Lamhix"
+version = 1
+main = "main.js"
+examples = ["serendipity", "كتاب", "petrichor"]
+sites = ["en.wiktionary.org"]
+delay_ms = 400

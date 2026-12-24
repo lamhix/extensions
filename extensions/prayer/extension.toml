@@ -1,0 +1,13 @@
+name = "Prayer Times"
+description = "Prayer times, the Qibla and the Hijri date for your city"
+keyword = "prayer"
+also = [
+  "prayers", "salah", "salat", "namaz", "adhan", "athan", "qibla", "qiblah", "hijri",
+  "صلاة", "الصلاة", "أوقات الصلاة", "مواعيد الصلاة", "أذان", "الأذان",
+  "قبلة", "القبلة", "اتجاه القبلة", "هجري", "الهجري", "التاريخ الهجري",
+]
+author = "Lamhix"
+contributors = ["JameelSawafta"]
+version = 1
+main = "main.js"
+examples = ["", "qibla", "hijri 2027-02-08"]

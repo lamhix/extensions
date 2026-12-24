@@ -1,0 +1,71 @@
+[
+  {
+    "query": "",
+    "storage": {
+      "home": {
+        "name": "Amman",
+        "latitude": 31.9539,
+        "longitude": 35.9106
+      }
+    },
+    "rows": [
+      {
+        "title": "Fajr  05:06",
+        "subtitle": "الفجر · Amman, Jordan",
+        "icon": "🕓"
+      },
+      {
+        "title": "Sunrise  06:33",
+        "subtitle": "الشروق · Amman, Jordan",
+        "icon": "🕓"
+      },
+      {
+        "title": "Dhuhr  11:35",
+        "subtitle": "الظهر · Amman, Jordan",
+        "icon": "🕓"
+      },
+      {
+        "title": "Asr  14:19",
+        "subtitle": "العصر · Amman, Jordan",
+        "icon": "🕓"
+      },
+      {
+        "title": "Maghrib  16:37",
+        "subtitle": "المغرب · Amman, Jordan",
+        "icon": "🕓"
+      },
+      {
+        "title": "Isha  18:05",
+        "subtitle": "العشاء · Amman, Jordan",
+        "icon": "🕓"
+      }
+    ]
+  },
+  {
+    "query": "qibla",
+    "storage": {
+      "home": {
+        "name": "Amman",
+        "latitude": 31.9539,
+        "longitude": 35.9106
+      }
+    },
+    "rows": [
+      {
+        "title": "Qibla  161° S",
+        "subtitle": "From true north, from Amman",
+        "icon": "🧭"
+      }
+    ]
+  },
+  {
+    "query": "hijri 2027-02-08",
+    "rows": [
+      {
+        "title": "1 رمضان 1448 هـ",
+        "subtitle": "Hijri date of 2027-02-08, may differ by a day from the announced one",
+        "icon": "🌙"
+      }
+    ]
+  }
+]

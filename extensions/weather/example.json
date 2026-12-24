@@ -4,26 +4,26 @@
     "rows": [
       {
         "title": "16°C  Amman",
-        "subtitle": "Cloudy · feels like 13° · wind 3 km/h · Amman Governorate, Jordan",
+        "subtitle": "Cloudy · feels like 13° · wind 5 km/h · Amman Governorate, Jordan",
         "icon": "☁️"
       },
       {
-        "title": "Today  18° / 8°",
+        "title": "Today  19° / 8°",
         "subtitle": "Cloudy",
         "icon": "☁️"
       },
       {
-        "title": "Tomorrow  22° / 11°",
+        "title": "Tomorrow  21° / 10°",
         "subtitle": "Cloudy",
         "icon": "☁️"
       },
       {
-        "title": "Saturday  18° / 10°",
-        "subtitle": "Fog",
-        "icon": "🌫️"
+        "title": "Saturday  18° / 9°",
+        "subtitle": "Cloudy",
+        "icon": "☁️"
       },
       {
-        "title": "Sunday  18° / 8°",
+        "title": "Sunday  17° / 6°",
         "subtitle": "Fog",
         "icon": "🌫️"
       },
@@ -39,26 +39,26 @@
     "rows": [
       {
         "title": "16°C  عمّان",
-        "subtitle": "Cloudy · feels like 13° · wind 3 km/h · محافظة عمّان, الأردن",
+        "subtitle": "Cloudy · feels like 13° · wind 5 km/h · محافظة عمّان, الأردن",
         "icon": "☁️"
       },
       {
-        "title": "Today  18° / 8°",
+        "title": "Today  19° / 8°",
         "subtitle": "Cloudy",
         "icon": "☁️"
       },
       {
-        "title": "Tomorrow  22° / 11°",
+        "title": "Tomorrow  21° / 10°",
         "subtitle": "Cloudy",
         "icon": "☁️"
       },
       {
-        "title": "Saturday  18° / 10°",
-        "subtitle": "Fog",
-        "icon": "🌫️"
+        "title": "Saturday  18° / 9°",
+        "subtitle": "Cloudy",
+        "icon": "☁️"
       },
       {
-        "title": "Sunday  18° / 8°",
+        "title": "Sunday  17° / 6°",
         "subtitle": "Fog",
         "icon": "🌫️"
       },
@@ -73,22 +73,22 @@
     "query": "tokyo",
     "rows": [
       {
-        "title": "7°C  Tokyo",
-        "subtitle": "Partly cloudy · feels like 5° · wind 3 km/h · Japan",
+        "title": "6°C  Tokyo",
+        "subtitle": "Cloudy · feels like 4° · wind 4 km/h · Japan",
         "icon": "☁️"
       },
       {
-        "title": "Today  7° / 4°",
+        "title": "Today  7° / 5°",
         "subtitle": "Rain · 100% chance of rain",
         "icon": "🌧️"
       },
       {
-        "title": "Tomorrow  8° / 2°",
+        "title": "Tomorrow  7° / 2°",
         "subtitle": "Cloudy · 76% chance of rain",
         "icon": "☁️"
       },
       {
-        "title": "Sunday  5° / -1°",
+        "title": "Sunday  7° / 0°",
         "subtitle": "Partly cloudy · 4% chance of rain",
         "icon": "🌤️"
       },

@@ -1,12 +1,9 @@
 // The weather now and in the next days, from open-meteo.com. It remembers one city, shown
 // when nothing is typed.
 
-interface Place {
-  name: string;
-  region: string;
-  latitude: number;
-  longitude: number;
-}
+import { findPlaces, type Found } from "../../lib/places";
+
+type Place = Omit<Found, "country">;
 
 interface Forecast {
   current: {
@@ -37,12 +34,8 @@ export const search: Lamhix.Search = async (query) => {
       },
     ];
   }
-  const typed = query.trim();
-  let places = await find(typed);
-  // القاهره is how many type القاهرة.
-  if (!places.length && typed.endsWith("ه")) places = await find(`${typed.slice(0, -1)}ة`);
-  const [first, ...others] = places;
-  if (!first) return [{ title: `No city called “${typed}”`, action: { type: "run", id: "stay" } }];
+  const [first, ...others] = await findPlaces(query.trim());
+  if (!first) return [{ title: `No city called “${query.trim()}”`, action: { type: "run", id: "stay" } }];
   return [...(await forecast(first)), ...others.map(other)];
 };
 
@@ -63,33 +56,6 @@ function split(id: string): [string, string] {
   const at = id.indexOf(":");
   return [id.slice(0, at), id.slice(at + 1)];
 }
-
-async function find(name: string): Promise<Place[]> {
-  const language = /\p{Script=Arabic}/u.test(name) ? "ar" : /\p{Script=Cyrillic}/u.test(name) ? "ru" : "en";
-  const { results = [] } = await ask(
-    `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(spelled(name))}&count=4&language=${language}`,
-  );
-  return results.map((found: any) => ({
-    name: found.name,
-    region: [found.admin1, found.country].filter((part) => part && part !== found.name).join(", "),
-    latitude: found.latitude,
-    longitude: found.longitude,
-  }));
-}
-
-// The service finds these only as they are written in full, which hardly anyone types.
-const CITIES = [
-  "عمّان", "إربد", "أبو ظبي", "أبوظبي", "الإسكندرية", "الإسماعيلية", "أسوان", "أسيوط", "أربيل", "أريحا",
-  "أبها", "الأحساء", "إدلب", "إسطنبول", "أنقرة", "أنطاليا", "أم درمان", "أغادير", "أثينا", "أمستردام",
-];
-
-const plain = (name: string) =>
-  name
-    .replace(/[\u064B-\u0652]/g, "")
-    .replace(/[أإآ]/g, "ا")
-    .replace(/ة$/, "ه");
-
-const spelled = (name: string) => CITIES.find((city) => plain(city) === plain(name)) ?? name;
 
 async function forecast(place: Place): Promise<Lamhix.Item[]> {
   const fahrenheit = Boolean(lamhix.storage.get("fahrenheit"));

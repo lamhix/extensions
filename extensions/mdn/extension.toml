@@ -1,0 +1,9 @@
+name = "MDN Web Docs"
+description = "HTML, CSS and JavaScript, explained by Mozilla Contributors"
+keyword = "mdn"
+author = "Lamhix"
+version = 1
+main = "main.js"
+examples = ["array map", "flexbox"]
+sites = ["developer.mozilla.org"]
+delay_ms = 400

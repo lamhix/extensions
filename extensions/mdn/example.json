@@ -1,0 +1,60 @@
+[
+  {
+    "query": "array map",
+    "rows": [
+      {
+        "title": "Array.prototype.map()",
+        "subtitle": "The map() method of Array instances creates a new array populated with the results of calling a provided funct…"
+      },
+      {
+        "title": "TypedArray.prototype.map()",
+        "subtitle": "The map() method of TypedArray instances creates a new typed array populated with the results of calling a pro…"
+      },
+      {
+        "title": "Array.prototype.flatMap()",
+        "subtitle": "The flatMap() method of Array instances returns a new array formed by applying a given callback function to ea…"
+      },
+      {
+        "title": "Array.from()",
+        "subtitle": "The Array.from() static method creates a new, shallow-copied Array instance from an iterable or array-like obj…"
+      },
+      {
+        "title": "Array.fromAsync()",
+        "subtitle": "The Array.fromAsync() static method creates a new, shallow-copied Array instance from an async iterable, itera…"
+      },
+      {
+        "title": "TypedArray.from()",
+        "subtitle": "The TypedArray.from() static method creates a new typed array from an array-like or iterable object. This meth…"
+      }
+    ]
+  },
+  {
+    "query": "flexbox",
+    "rows": [
+      {
+        "title": "Flexbox",
+        "subtitle": "Flexbox is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill…"
+      },
+      {
+        "title": "Flexbox",
+        "subtitle": "Flexbox is the commonly-used name for the CSS flexible box layout module, a layout model for displaying items…"
+      },
+      {
+        "title": "Basic concepts of flexbox",
+        "subtitle": "The flexible box layout module (usually referred to as flexbox) is a one-dimensional layout model for distribu…"
+      },
+      {
+        "title": "Box alignment in flexbox",
+        "subtitle": "The box alignment module details how alignment works in various layout methods. In this guide, we explore how…"
+      },
+      {
+        "title": "Test your skills: Flexbox",
+        "subtitle": "The aim of this skill test is to help you assess whether you understand how flexbox and flex items behave. Bel…"
+      },
+      {
+        "title": "Typical use cases of flexbox",
+        "subtitle": "In this guide, we will take a look at some of the common use cases for flexbox — those places where flexbox ma…"
+      }
+    ]
+  }
+]

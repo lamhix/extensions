@@ -1,0 +1,10 @@
+name = "Command Examples"
+description = "How to use a terminal command, by the tldr-pages contributors"
+keyword = "tldr"
+also = ["cheat"]
+author = "Lamhix"
+version = 1
+main = "main.js"
+examples = ["tar", "git commit", "ffmpeg"]
+sites = ["raw.githubusercontent.com"]
+delay_ms = 400

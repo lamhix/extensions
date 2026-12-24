@@ -1,0 +1,10 @@
+name = "Weather"
+description = "Now and the next days in any city"
+keyword = "weather"
+also = ["طقس", "الطقس", "حالة الطقس", "погода", "καιρός"]
+icon = "🌤️"
+author = "Lamhix"
+version = 1
+main = "main.js"
+sites = ["api.open-meteo.com", "geocoding-api.open-meteo.com"]
+delay_ms = 300

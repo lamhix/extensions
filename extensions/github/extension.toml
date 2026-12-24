@@ -1,0 +1,10 @@
+name = "GitHub Search"
+description = "Find a repository and copy its clone command"
+keyword = "repo"
+also = ["repos"]
+author = "Lamhix"
+version = 1
+main = "main.js"
+examples = ["terminal emulator", "text editor"]
+sites = ["api.github.com"]
+delay_ms = 600

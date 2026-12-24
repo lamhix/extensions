@@ -10,5 +10,6 @@
   "devDependencies": {
     "lamhix-store": "git+https://github.com/lamhix/store.git"
   },
-  "official": ["crates", "dictionary", "github", "mdn", "notes", "npm", "prayer", "quran", "tldr", "weather", "wikipedia"]
+  "official": ["crates", "dictionary", "github", "mdn", "notes", "npm", "prayer", "quran", "tldr", "weather", "wikipedia"],
+  "featured": ["weather", "github", "quran"]
 }

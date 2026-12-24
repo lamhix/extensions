@@ -17,7 +17,6 @@ extensions/my-extension/
   extension.toml   its name, the word that opens it, who made it, the sites it asks
   main.ts          what it does (or main.js)
   icon.svg         its icon, a square picture of only shapes; without one it has an emoji
-  example.json     written for you
 ```
 
 `main.ts` has one function. It gets what was typed after the word, and returns the rows to
@@ -51,8 +50,9 @@ kind are in `other`, they get their own.
 `author` is your name or the one you go by; the store shows it beside the extension. Those
 by Lamhix itself are marked Official instead. `contributors` are the GitHub names of
 everyone who wrote it, for their pictures on its page: add yours when you improve one.
-`example.json` is written by `npm start`, from what the extension answers to its `examples`;
-send it along.
+`examples` are searches that show what it does. The store runs them itself and plays what they
+answer on its page. One that shows little before something is saved in it, as notes do, says in
+`saved.json` what to start with.
 
 Somebody reads every extension, and every change to one, before it is taken in. It should:
 

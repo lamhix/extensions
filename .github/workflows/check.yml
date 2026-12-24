@@ -12,7 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: npm ci --ignore-scripts && npm run build && npm run site
+      # What the extensions answered before, for when a service is away.
+      - uses: actions/cache@v6
+        with:
+          path: answers
+          key: answers-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: answers-
+      - run: npm ci --ignore-scripts && npm run site

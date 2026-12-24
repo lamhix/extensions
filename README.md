@@ -16,8 +16,8 @@ explains how they work. Then:
 1. Fork this repository and clone your fork. With [Node.js](https://nodejs.org) 22 or newer,
    run `npm install` in it once.
 2. `npm start my-extension` makes `extensions/my-extension`, a small extension that works,
-   puts it in your own Lamhix and shows its page of the store on this computer. It does the
-   last two again whenever you save, and says what is still missing.
+   and puts it in your own Lamhix to try. It does that again whenever you save, and says what
+   is still missing.
 3. Make it yours: what it does in `main.ts` (or a `main.js`), what it is in
    `extension.toml`, and its icon in `icon.svg`, a square picture of only shapes. Without
    one it has an emoji.
@@ -29,8 +29,8 @@ becomes part of your `main.js`.
 `author` is your name or the one you go by; the store shows it beside the extension. Those
 by Lamhix itself are marked Official instead. `contributors` are the GitHub names of
 everyone who wrote it, for their pictures on its page: add yours when you improve one.
-`example.json` is written by `npm start`, from what the extension answers to its `examples`:
-the pictures on its page are drawn from it.
+`example.json` is written by `npm start`, from what the extension answers to its `examples`;
+send it along.
 
 Somebody reads every extension, and every change to one, before it is taken in. It should:
 
@@ -44,12 +44,8 @@ them first.
 
 ## How it gets to people
 
-Whoever has the key of Lamhix's releases runs `npm run release`. It makes `store.json` from
-the sources here, the list that Lamhix shows, with the files in it; asks for the password of
-the key, signs the list and pushes it. Lamhix looks for a new list every few hours and takes
-none without a right signature.
-
-What `npm` runs here, and the website, are made in [lamhix/store](https://github.com/lamhix/store).
+Once it is taken in, it goes out with the next list of the store, which is signed: Lamhix
+takes no other. There is nothing more for you to do.
 
 ## License
 

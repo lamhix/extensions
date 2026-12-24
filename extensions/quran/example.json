@@ -1,0 +1,88 @@
+[
+  {
+    "query": "مع العسر يسرا",
+    "rows": [
+      {
+        "title": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+        "subtitle": "سورة الشرح 5"
+      },
+      {
+        "title": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+        "subtitle": "سورة الشرح 6"
+      }
+    ]
+  },
+  {
+    "query": "2:255",
+    "rows": [
+      {
+        "title": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَل…",
+        "subtitle": "سورة البقرة 255"
+      },
+      {
+        "title": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] ex…",
+        "subtitle": "Al-Baqara 2:255, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "Open سورة البقرة 255",
+        "subtitle": "2 · Al-Baqara, The Cow · 286 verses",
+        "icon": "🔗"
+      }
+    ]
+  },
+  {
+    "query": "الكهف 10",
+    "rows": [
+      {
+        "title": "إِذْ أَوَى الْفِتْيَةُ إِلَى الْكَهْفِ فَقَالُوا رَبَّنَا آتِنَا مِنْ لَدُنْكَ ر…",
+        "subtitle": "سورة الكهف 10"
+      },
+      {
+        "title": "[Mention] when the youths retreated to the cave and said, \"Our Lord, grant us fr…",
+        "subtitle": "Al-Kahf 18:10, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "Open سورة الكهف 10",
+        "subtitle": "18 · Al-Kahf, The Cave · 110 verses",
+        "icon": "🔗"
+      }
+    ]
+  },
+  {
+    "query": "patience",
+    "rows": [
+      {
+        "title": "And seek help through patience and prayer, and indeed, it is difficult except fo…",
+        "subtitle": "Al-Baqara 2:45, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "O you who have believed, seek help through patience and prayer. Indeed, Allah is…",
+        "subtitle": "Al-Baqara 2:153, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "And when they went forth to [face] Goliath and his soldiers, they said, \"Our Lor…",
+        "subtitle": "Al-Baqara 2:250, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "And you do not resent us except because we believed in the signs of our Lord whe…",
+        "subtitle": "Al-A'raaf 7:126, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "And they brought upon his shirt false blood. [Jacob] said, \"Rather, your souls h…",
+        "subtitle": "Yusuf 12:18, Saheeh International",
+        "icon": "🌐"
+      },
+      {
+        "title": "[Jacob] said, \"Rather, your souls have enticed you to something, so patience is…",
+        "subtitle": "Yusuf 12:83, Saheeh International",
+        "icon": "🌐"
+      }
+    ]
+  }
+]

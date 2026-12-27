@@ -2,5 +2,8 @@
 {
   "name": "lamhix-store",
   "compatibility_date": "2026-12-27",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public" },
+  // Only at its own address.
+  "workers_dev": false,
+  "preview_urls": false
 }

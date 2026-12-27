@@ -1,0 +1,6 @@
+// How Cloudflare shows the store's website: what `npm run site` makes.
+{
+  "name": "lamhix-store",
+  "compatibility_date": "2026-12-27",
+  "assets": { "directory": "./public" }
+}
